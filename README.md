@@ -4,7 +4,7 @@
 
 SSIS Analyzer loads SQL Server Integration Services projects, shows **every** element of each package, visualizes the control flow, lets you compare two versions, traces data **lineage**, and exports self‑contained HTML documentation.
 
-**Platform:** Windows desktop app (.NET 9, WinForms)  
+**Platform:** Windows desktop app (.NET Framework 4.8, WinForms)  
 **Theme:** Visual Studio dark theme
 
 ---
@@ -53,48 +53,33 @@ SsisAnalyzer.exe --lineage <project.ispac>                  Lineage analysis
 
 ## Getting Started
 
-1. **Launch** `SsisAnalyzer.exe`
-2. **Add Sources** via File menu:
+1. **Download** and unzip the full contents of this repository — `SsisAnalyzer.exe`
+   needs the DLLs alongside it (framework-dependent deployment, not a single file).
+2. **Launch** `SsisAnalyzer.exe`
+3. **Add Sources** via File menu:
    - `.ispac` project files
    - Individual `.dtsx` packages
    - Deployed projects from SSISDB
-3. **Explore** packages in the tree (left)
-4. **View** control flow diagram (top‑right)
-5. **Export** as HTML for documentation
-
-### First Run
-- 30‑day trial starts automatically (fully featured)
-- After trial ends: install license or exports are watermarked
-
----
-
-## Licensing
-
-| Period | Status |
-|--------|--------|
-| 0–30 days | Trial (full functionality) |
-| After trial | Licensed or watermarked exports |
-
-**Install License:**
-- Help → About / License…
-- Send Machine ID to vendor
-- Install `.lic` file
+4. **Explore** packages in the tree (left)
+5. **View** control flow diagram (top‑right)
+6. **Export** as HTML for documentation
 
 ---
 
 ## Documentation
 
-📖 **User Manual** [MANUAL.md](./docs/MANUAL.md) — Comprehensive guide with examples
+📖 **User Manual** [MANUAL.md](./MANUAL.md) — Comprehensive guide with examples
 
 ---
 
 ## System Requirements
 
-- **OS:** Windows 10 / 11 / Server 2019+
-- **Runtime:** .NET 9 Desktop Runtime
+- **OS:** Windows 10 / 11 / Server 2016+
+- **Runtime:** .NET Framework 4.8 (pre-installed on Windows 10 1903+/Server 2019+;
+  a routine Windows Update on older systems)
 - **SQL Server:** 2012 or later (for SSISDB access)
 - **Memory:** 4 GB recommended
-- **Disk:** 500 MB for installation + working files
+- **Disk:** ~15 MB for installation + working files
 
 ---
 
@@ -107,7 +92,7 @@ https://github.com/JankeUwe/SsisAnalyzer/issues
 
 ## License
 
-Proprietary. See LICENSE file for details.
+Proprietary.
 
 **© dtcSoftware · Janke**  
 https://www.powershelldba.de
