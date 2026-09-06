@@ -95,4 +95,5 @@ https://github.com/JankeUwe/SsisAnalyzer/issues
 Proprietary.
 
 **© dtcSoftware · Janke**  
+Projektseite: https://www.powershelldba.de/ssisanalyzer/  
 https://www.powershelldba.de
